@@ -1,0 +1,13 @@
+occupancy,river_distance_band,n_buildings,tsi_mio,avg_tsi_k
+commercial,a: < 500 m,174,251.4,1445.0
+commercial,b: 500 to 1000 m,174,249.0,1431.0
+commercial,c: 1000 to 2000 m,340,506.2,1489.0
+commercial,d: > 2000 m,331,490.5,1482.0
+industrial,a: < 500 m,95,528.5,5563.0
+industrial,b: 500 to 1000 m,88,614.5,6982.0
+industrial,c: 1000 to 2000 m,171,981.4,5739.0
+industrial,d: > 2000 m,159,1005.6,6324.0
+residential,a: < 500 m,651,246.7,379.0
+residential,b: 500 to 1000 m,631,239.1,379.0
+residential,c: 1000 to 2000 m,1134,428.2,378.0
+residential,d: > 2000 m,1052,419.1,398.0

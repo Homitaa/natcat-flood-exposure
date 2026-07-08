@@ -1,0 +1,3 @@
+scenario,n_buildings_total,n_buildings_affected,share_affected_pct,tsi_total_mio,tsi_affected_mio,scenario_loss_mio,loss_to_tsi_pct
+HQ100,5000,1645,32.9,5960.0,1965.7,689.7,11.57
+HQ200,5000,2508,50.2,5960.0,2926.1,1348.2,22.62
